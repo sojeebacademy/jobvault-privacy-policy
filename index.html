@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | JobVault</title>
+  <style>
+    :root {
+      --primary: #1a56db;
+      --primary-dark: #1e429f;
+      --accent: #f3f4f6;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --card: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #f9fafb;
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: white;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    header .logo {
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    header .logo span { color: #93c5fd; }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+      margin-top: 4px;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 14px;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 0.8rem;
+      letter-spacing: 0.4px;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 40px auto 60px;
+      padding: 0 20px;
+    }
+
+    .intro-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 32px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+
+    .intro-card p {
+      color: var(--muted);
+      font-size: 0.97rem;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #eff6ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    p, li { font-size: 0.97rem; color: #374151; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    ul li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    ul li::before {
+      content: "✓";
+      color: var(--primary);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    ul.no-icon li::before { display: none; }
+
+    ul.no-collect li::before {
+      content: "✕";
+      color: #ef4444;
+    }
+
+    .highlight-box {
+      background: #eff6ff;
+      border-left: 4px solid var(--primary);
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin-top: 14px;
+      font-size: 0.95rem;
+      color: #1e40af;
+    }
+
+    .tag-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .tag {
+      background: #eff6ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, #eff6ff 0%, #e0f2fe 100%);
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+
+    .contact-card h2 { margin-bottom: 10px; }
+
+    .contact-card a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-card a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      background: white;
+    }
+
+    @media (max-width: 600px) {
+      section, .intro-card, .contact-card { padding: 20px 18px; }
+      header { padding: 36px 16px 30px; }
+      header .logo { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Job<span>Vault</span></div>
+  <p>বাংলাদেশের চাকরিপ্রার্থীদের জন্য চাকরি ট্র্যাকার অ্যাপ</p>
+  <div class="badge">গোপনীয়তা নীতি / Privacy Policy</div>
+</header>
+
+<main>
+
+  <div class="intro-card">
+    <p>JobVault ব্যবহার করার জন্য আপনাকে ধন্যবাদ। এই গোপনীয়তা নীতিতে আমরা ব্যাখ্যা করেছি যে আমরা কী তথ্য সংগ্রহ করি, কীভাবে ব্যবহার করি এবং আপনার তথ্য কতটুকু সুরক্ষিত রাখি। JobVault একটি চাকরির আবেদন ট্র্যাকিং অ্যাপ যা বাংলাদেশের সরকারি ও বেসরকারি চাকরিপ্রার্থীদের জন্য তৈরি।</p>
+  </div>
+
+  <!-- যা সংগ্রহ করা হয় -->
+  <section>
+    <div class="section-header">
+      <div class="icon">📋</div>
+      <h2>আমরা যা তথ্য সংগ্রহ করি</h2>
+    </div>
+    <ul>
+      <li>আপনার দেওয়া ব্যক্তিগত প্রোফাইল তথ্য (নাম, ঠিকানা, জন্মতারিখ, NID নম্বর ইত্যাদি) — শুধুমাত্র আপনার ডিভাইসে এবং ঐচ্ছিকভাবে Firebase-এ সংরক্ষিত হয়</li>
+      <li>আপনার যোগ করা চাকরির আবেদনের তথ্য (পদবি, দপ্তর, পরীক্ষার তারিখ, ফলাফল ইত্যাদি)</li>
+      <li>শিক্ষাগত যোগ্যতার তথ্য (যা আপনি নিজে প্রবেশ করান)</li>
+      <li>অ্যাপ ব্যবহারের পরিসংখ্যান ও ত্রুটি লগ (ক্র্যাশ রিপোর্ট)</li>
+    </ul>
+    <div class="highlight-box">
+      আপনার সমস্ত ব্যক্তিগত তথ্য স্থানীয়ভাবে (Room Database) আপনার ডিভাইসে সংরক্ষিত হয়। Firebase সিঙ্ক্রোনাইজেশন ঐচ্ছিক এবং শুধুমাত্র লগইন করলেই সক্রিয় হয়।
+    </div>
+  </section>
+
+  <!-- যা সংগ্রহ করা হয় না -->
+  <section>
+    <div class="section-header">
+      <div class="icon">🚫</div>
+      <h2>আমরা যা সংগ্রহ করি না</h2>
+    </div>
+    <ul class="no-collect">
+      <li>আপনার ব্যাংক অ্যাকাউন্ট বা আর্থিক তথ্য</li>
+      <li>আপনার অবস্থান (GPS বা লোকেশন ডেটা)</li>
+      <li>ক্যামেরা বা মাইক্রোফোন ডেটা</li>
+      <li>কন্ট্যাক্ট লিস্ট বা মেসেজ</li>
+      <li>তৃতীয় পক্ষের সোশ্যাল মিডিয়া তথ্য</li>
+      <li>আপনার ব্রাউজিং ইতিহাস</li>
+    </ul>
+  </section>
+
+  <!-- ডিভাইসে সংরক্ষিত তথ্য -->
+  <section>
+    <div class="section-header">
+      <div class="icon">📱</div>
+      <h2>ডিভাইসে সংরক্ষিত তথ্য</h2>
+    </div>
+    <p>নিচের তথ্যগুলো সম্পূর্ণ আপনার ডিভাইসে Local Database (Room)-এ সংরক্ষিত থাকে:</p>
+    <div class="tag-grid">
+      <span class="tag">চাকরির আবেদন তালিকা</span>
+      <span class="tag">ব্যক্তিগত প্রোফাইল</span>
+      <span class="tag">শিক্ষাগত যোগ্যতা</span>
+      <span class="tag">পরীক্ষার সময়সূচি</span>
+      <span class="tag">ব্যবহারকারীর পাসওয়ার্ড (এনক্রিপ্টেড)</span>
+      <span class="tag">রোল ও সিট নম্বর</span>
+      <span class="tag">অ্যাপ সেটিংস</span>
+    </div>
+    <div class="highlight-box">
+      এই তথ্যগুলো আপনার ডিভাইস থেকে আমাদের কাছে পাঠানো হয় না। আপনি Firebase লগইন না করলে কোনো তথ্যই সার্ভারে যায় না।
+    </div>
+  </section>
+
+  <!-- Firebase ও ক্লাউড সিঙ্ক -->
+  <section>
+    <div class="section-header">
+      <div class="icon">☁️</div>
+      <h2>Firebase ও ক্লাউড সিঙ্ক্রোনাইজেশন</h2>
+    </div>
+    <p>JobVault-এ Firebase Authentication ও Firestore ব্যবহারের সুবিধা রয়েছে, তবে এটি সম্পূর্ণ ঐচ্ছিক।</p>
+    <ul style="margin-top: 14px;">
+      <li>Firebase লগইন করলে আপনার ডেটা Google-এর Firebase সার্ভারে এনক্রিপ্টেড আকারে সংরক্ষিত হতে পারে</li>
+      <li>Firebase-এর গোপনীয়তা নীতি Google-এর নিজস্ব নীতি অনুযায়ী পরিচালিত হয়</li>
+      <li>আপনি যেকোনো সময় অ্যাকাউন্ট মুছে ডেটা ডিলিট করতে পারবেন</li>
+      <li>লগইন ছাড়াই অ্যাপের সব সুবিধা উপভোগ করা সম্ভব</li>
+    </ul>
+  </section>
+
+  <!-- ইন্টারনেট অনুমতি -->
+  <section>
+    <div class="section-header">
+      <div class="icon">🌐</div>
+      <h2>অ্যাপ অনুমতি (Permissions)</h2>
+    </div>
+    <p>JobVault শুধুমাত্র নিচের Android অনুমতিগুলো ব্যবহার করে:</p>
+    <ul style="margin-top: 14px;">
+      <li><strong>INTERNET</strong> — Firebase সিঙ্ক্রোনাইজেশন ও AI ফিচারের জন্য (ঐচ্ছিক)</li>
+      <li><strong>ACCESS_NETWORK_STATE</strong> — নেটওয়ার্ক সংযোগ পরীক্ষার জন্য</li>
+    </ul>
+    <div class="highlight-box">
+      অ্যাপটি আপনার ক্যামেরা, মাইক্রোফোন, কন্ট্যাক্ট, GPS বা স্টোরেজ ব্যবহার করে না।
+    </div>
+  </section>
+
+  <!-- PDF এক্সপোর্ট -->
+  <section>
+    <div class="section-header">
+      <div class="icon">📄</div>
+      <h2>PDF এক্সপোর্ট ও ডেটা শেয়ারিং</h2>
+    </div>
+    <ul>
+      <li>আপনি চাইলে আপনার আবেদনের তালিকা PDF আকারে এক্সপোর্ট করতে পারবেন</li>
+      <li>PDF ফাইল শুধুমাত্র আপনার ডিভাইসে তৈরি হয় এবং আপনি নিজেই নিয়ন্ত্রণ করেন</li>
+      <li>আমরা আপনার PDF ফাইল কোনো সার্ভারে আপলোড করি না</li>
+      <li>শেয়ার করার সিদ্ধান্ত সম্পূর্ণ আপনার নিজের</li>
+    </ul>
+  </section>
+
+  <!-- ডেটা সুরক্ষা -->
+  <section>
+    <div class="section-header">
+      <div class="icon">🔒</div>
+      <h2>ডেটা সুরক্ষা</h2>
+    </div>
+    <ul>
+      <li>আপনার পাসওয়ার্ড ও সংবেদনশীল তথ্য Local Database-এ এনক্রিপ্টেড আকারে সংরক্ষিত হয়</li>
+      <li>Firebase-এ ডেটা পাঠানো হলে তা SSL/TLS এনক্রিপশনের মাধ্যমে সুরক্ষিত থাকে</li>
+      <li>আমরা আপনার ব্যক্তিগত তথ্য কোনো তৃতীয় পক্ষের কাছে বিক্রি বা হস্তান্তর করি না</li>
+      <li>অ্যাপ আনইনস্টল করলে ডিভাইসের সব ডেটা মুছে যায়</li>
+    </ul>
+  </section>
+
+  <!-- শিশুদের গোপনীয়তা -->
+  <section>
+    <div class="section-header">
+      <div class="icon">👶</div>
+      <h2>শিশুদের গোপনীয়তা</h2>
+    </div>
+    <p>JobVault মূলত প্রাপ্তবয়স্ক চাকরিপ্রার্থীদের জন্য তৈরি। আমরা ১৩ বছরের কম বয়সী শিশুদের থেকে জেনেশুনে কোনো ব্যক্তিগত তথ্য সংগ্রহ করি না।</p>
+  </section>
+
+  <!-- নীতি পরিবর্তন -->
+  <section>
+    <div class="section-header">
+      <div class="icon">🔄</div>
+      <h2>নীতি পরিবর্তন</h2>
+    </div>
+    <p>আমরা সময়ে সময়ে এই গোপনীয়তা নীতি আপডেট করতে পারি। যেকোনো পরিবর্তন এই পেইজে প্রকাশ করা হবে এবং তারিখ আপডেট করা হবে। অ্যাপ ব্যবহার অব্যাহত রাখলে আপডেট করা নীতি গ্রহণ করা বলে ধরে নেওয়া হবে।</p>
+  </section>
+
+  <!-- যোগাযোগ -->
+  <div class="contact-card">
+    <div class="section-header">
+      <div class="icon" style="background:#dbeafe;">📬</div>
+      <h2>আমাদের সাথে যোগাযোগ করুন</h2>
+    </div>
+    <p>এই গোপনীয়তা নীতি সম্পর্কে আপনার কোনো প্রশ্ন বা উদ্বেগ থাকলে আমাদের সাথে যোগাযোগ করুন:</p>
+    <br />
+    <p><strong>অ্যাপ:</strong> JobVault</p>
+    <p><strong>দেশ:</strong> বাংলাদেশ</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>সর্বশেষ আপডেট: জুন ২০২৬</p>
+  <p style="margin-top:6px;">© ২০২৬ JobVault। সর্বস্বত্ব সংরক্ষিত।</p>
+</footer>
+
+</body>
+</html>
