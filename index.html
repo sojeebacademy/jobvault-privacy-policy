@@ -426,6 +426,7 @@
   <a href="#intro">ভূমিকা</a>
   <a href="#collect">তথ্য সংগ্রহ</a>
   <a href="#firebase">Firebase</a>
+  <a href="#purchases">ইন-অ্যাপ ক্রয়</a>
   <a href="#nocollect">যা সংগ্রহ হয় না</a>
   <a href="#security">নিরাপত্তা</a>
   <a href="#delete">অ্যাকাউন্ট ডিলিট</a>
@@ -438,10 +439,10 @@
 
   <!-- ── INTRO ── -->
   <div class="intro-card" id="intro">
-    <p>JobVault একটি Android অ্যাপ যা বাংলাদেশের সরকারি ও বেসরকারি চাকরিপ্রার্থীদের চাকরির আবেদন, পরীক্ষার তথ্য ও ব্যক্তিগত প্রোফাইল সংরক্ষণ ও ব্যবস্থাপনার জন্য তৈরি। অ্যাপটি ব্যবহার করতে হলে অ্যাকাউন্ট তৈরি ও লগইন করা বাধ্যতামূলক, কারণ ব্যবহারকারীর সমস্ত ডেটা Firebase-এ ক্লাউডে সংরক্ষিত হয় — এটিই এই অ্যাপের মূল উদ্দেশ্য।</p>
+    <p>JobVault একটি Android অ্যাপ যা বাংলাদেশের সরকারি ও বেসরকারি চাকরিপ্রার্থীদের চাকরির আবেদন, পরীক্ষার তথ্য ও ব্যক্তিগত প্রোফাইল সংরক্ষণ ও ব্যবস্থাপনার জন্য তৈরি। অ্যাপটি ব্যবহার করতে হলে অ্যাকাউন্ট তৈরি ও লগইন করা বাধ্যতামূলক, কারণ ব্যবহারকারীর সমস্ত ডেটা Firebase-এ ক্লাউডে সংরক্ষিত হয় — এটিই এই অ্যাপের মূল উদ্দেশ্য। অ্যাপে ঐচ্ছিক ইন-অ্যাপ ক্রয় (যেমন প্রিমিয়াম ফিচার) থাকতে পারে, যা সম্পূর্ণভাবে Google Play Billing-এর মাধ্যমে পরিচালিত হয়।</p>
     <div class="intro-date">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-      সর্বশেষ আপডেট: জুন ২০২৬
+      সর্বশেষ আপডেট: নভেম্বর ২০২৬
     </div>
   </div>
 
@@ -491,6 +492,12 @@
         </div>
         <p><strong>অ্যাকাউন্ট শংসাপত্র:</strong> পোর্টাল লগইন আইডি ও পাসওয়ার্ড — এনক্রিপ্টেড আকারে সংরক্ষিত হয়</p>
       </div>
+      <div class="item">
+        <div class="item-dot blue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+        </div>
+        <p><strong>ক্রয়ের তথ্য (ইন-অ্যাপ ক্রয় করলে):</strong> কোন প্রোডাক্ট কেনা হয়েছে, ক্রয়ের স্ট্যাটাস, সাবস্ক্রিপশন সক্রিয় আছে কিনা এবং Google Play প্রদত্ত purchase token — শুধু ক্রয় যাচাই ও ফিচার চালু রাখার জন্য</p>
+      </div>
     </div>
 
     <div class="highlight">
@@ -538,6 +545,46 @@
     </div>
   </div>
 
+  <!-- ── ইন-অ্যাপ ক্রয় ── -->
+  <div class="card" id="purchases">
+    <div class="card-header">
+      <div class="icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1" y="4" width="22" height="16" rx="2"/>
+          <line x1="1" y1="10" x2="23" y2="10"/>
+        </svg>
+      </div>
+      <h2>ইন-অ্যাপ ক্রয় ও পেমেন্ট</h2>
+    </div>
+    <p style="color:var(--slate-700); font-size:0.95rem; margin-bottom:16px;">JobVault-এ ইন-অ্যাপ ক্রয় বা সাবস্ক্রিপশন থাকলে তা শুধুমাত্র <strong>Google Play Billing</strong>-এর মাধ্যমে সম্পন্ন হয়।</p>
+
+    <div class="item-list">
+      <div class="item">
+        <div class="item-dot green">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <p><strong>পেমেন্ট Google পরিচালনা করে:</strong> আপনার কার্ড, ব্যাংক বা অন্যান্য পেমেন্ট তথ্য সরাসরি Google Play-তে দেওয়া হয়। আমরা এসব তথ্য দেখি না, সংগ্রহ করি না বা সংরক্ষণ করি না।</p>
+      </div>
+      <div class="item">
+        <div class="item-dot green">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <p><strong>আমরা যা পাই:</strong> শুধু ক্রয় সফল হয়েছে কিনা, কোন প্রোডাক্ট এবং purchase token — ক্রয় যাচাই করে সংশ্লিষ্ট ফিচার চালু করার জন্য।</p>
+      </div>
+      <div class="item">
+        <div class="item-dot green">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <p><strong>রিফান্ড ও সাবস্ক্রিপশন বাতিল:</strong> Google Play-এর নীতি অনুযায়ী পরিচালিত হয়। সাবস্ক্রিপশন বাতিল বা পরিচালনা করতে Google Play Store → Payments &amp; subscriptions → Subscriptions-এ যান।</p>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      Google Play-এর পেমেন্ট ও গোপনীয়তা নীতি প্রযোজ্য। বিস্তারিত: <strong>policies.google.com/privacy</strong>
+    </div>
+  </div>
+
   <!-- ── যা সংগ্রহ হয় না ── -->
   <div class="card" id="nocollect">
     <div class="card-header">
@@ -572,7 +619,7 @@
         <div class="item-dot red">
           <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </div>
-        <p>ব্যাংক বা আর্থিক তথ্য</p>
+        <p>আপনার কার্ড, ব্যাংক বা মোবাইল পেমেন্ট তথ্য (ইন-অ্যাপ ক্রয়ের পেমেন্ট শুধু Google Play পরিচালনা করে)</p>
       </div>
       <div class="item">
         <div class="item-dot red">
@@ -627,7 +674,7 @@
         <div class="item-dot green">
           <svg viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
         </div>
-        <p>আপনার ডেটা কোনো বিজ্ঞাপন বা তৃতীয় পক্ষের সাথে <strong>শেয়ার করা হয় না</strong></p>
+        <p>আপনার ডেটা কোনো বিজ্ঞাপন বা তৃতীয় পক্ষের সাথে <strong>শেয়ার করা হয় না</strong> (ক্রয় প্রক্রিয়াকরণের জন্য Google Play ছাড়া)</p>
       </div>
     </div>
   </div>
@@ -737,7 +784,7 @@
 </main>
 
 <footer>
-  <strong>JobVault</strong> &nbsp;·&nbsp; সর্বশেষ আপডেট: জুন ২০২৬ &nbsp;·&nbsp; © ২০২৬ সর্বস্বত্ব সংরক্ষিত
+  <strong>JobVault</strong> &nbsp;·&nbsp; সর্বশেষ আপডেট: নভেম্বর ২০২৬ &nbsp;·&nbsp; © ২০২৬ সর্বস্বত্ব সংরক্ষিত
 </footer>
 
 </body>
