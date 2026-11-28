@@ -30,8 +30,9 @@
   }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; scroll-padding-top: 84px; }
-  body { font-family: var(--text); background: var(--paper); color: var(--ink); font-size: 1rem; line-height: 1.75; -webkit-font-smoothing: antialiased; }
-  a { color: var(--teal-600); text-underline-offset: 3px; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { overflow-x: hidden; font-family: var(--text); background: var(--paper); color: var(--ink); font-size: 1rem; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+  a { overflow-wrap: anywhere; color: var(--teal-600); text-underline-offset: 3px; }
   a:hover { color: var(--orange-500); }
   :focus-visible { outline: 3px solid var(--orange-500); outline-offset: 3px; border-radius: 4px; }
 
@@ -102,6 +103,7 @@
     .toc-title { display: none; }
     .toc ul { display: flex; gap: 4px; overflow-x: auto; border-left: 0; scrollbar-width: none; }
     .toc ul::-webkit-scrollbar { display: none; }
+    .toc ul { -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); padding-right: 28px; }
     .toc a { white-space: nowrap; padding: 14px 12px; margin: 0; border-left: 0; border-bottom: 3px solid transparent; }
     .toc a.active { border-left: 0; border-bottom-color: var(--orange-500); }
     main { padding-top: 32px; }
@@ -119,6 +121,21 @@
     .contact dl { grid-template-columns: 1fr; gap: 0; }
     .contact dd { margin-bottom: 10px; }
     h2 { font-size: 1.4rem; }
+    .hero h1 { font-size: 2.3rem; }
+    .hero p { font-size: 1rem; }
+    .hero::after { bottom: -96px; opacity: .9; }
+    .lead { font-size: 1.05rem; }
+    section { padding: 28px 0; }
+    .callout { padding: 14px 16px; }
+    .contact h2 { font-size: 1.5rem; }
+    footer { padding: 22px 20px 28px; line-height: 1.9; }
+    footer .sep { display: none; }
+    footer span.line { display: block; }
+  }
+  @media (max-width: 380px) {
+    .logo-tile img { width: 118px; }
+    .logo-tile { padding: 12px 14px; border-radius: 22px; }
+    .hero h1 { font-size: 2rem; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   @media print {
@@ -223,7 +240,7 @@
   </main>
 </div>
 
-<footer><strong>JobVault</strong> &nbsp;·&nbsp; Last updated November 28, 2026 &nbsp;·&nbsp; © 2026 Sojeeb Academy. All rights reserved.</footer>
+<footer><span class="line"><strong>JobVault</strong></span><span class="sep"> &nbsp;·&nbsp; </span><span class="line">Last updated November 28, 2026</span><span class="sep"> &nbsp;·&nbsp; </span><span class="line">© 2026 Sojeeb Academy. All rights reserved.</span></footer>
 
 <script>
   (function () {
@@ -235,7 +252,7 @@
         if (!e.isIntersecting) return;
         var i = targets.indexOf(e.target);
         links.forEach(function (l, j) { l.classList.toggle('active', j === i); if (j === i) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); });
-        if (window.innerWidth <= 860 && links[i].scrollIntoView) links[i].scrollIntoView({ inline: 'center', block: 'nearest' });
+        if (window.innerWidth <= 860) { var ul = links[i].closest('ul'); ul.scrollTo({ left: links[i].offsetLeft - (ul.clientWidth - links[i].offsetWidth) / 2, behavior: 'smooth' }); }
       });
     }, { rootMargin: '-20% 0px -70% 0px' });
     targets.forEach(function (t) { if (t) io.observe(t); });
